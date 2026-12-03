@@ -55,3 +55,12 @@
 .support.workspace .record-list .list-message{font-size:14px;line-height:1.5}.support.workspace .record-list .list-message strong{display:block;font-size:20px;font-weight:700}.support.workspace .record-list .list-message p{margin:6px 0 16px}.support.workspace .record-list .list-message button{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;text-underline-offset:4px}
 .dispatch-home{background:#f6f3eb}.dispatch-intro{padding-block:clamp(24px,4vw,56px)}.dispatch-heading{padding-top:0}.dispatch-heading h1{font-family:Georgia,serif;font-weight:400}.dispatch-sample{border:0;border-radius:12px;overflow:hidden;box-shadow:0 10px 38px #34362912}.dispatch-sample-head{font:600 16px/1.5 system-ui;background:#253831}.dispatch-sample-head>span:last-child,.review-heading>span:last-child{font:400 14px/1.5 system-ui;color:inherit}.sample-queue button.sample-row{width:100%;text-align:left;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);border-left:4px solid transparent;cursor:pointer}.sample-queue button.active{background:white;border-left-color:var(--accent)}.sample-row small{display:block;color:var(--muted);margin-top:5px}.sample-review h2{font:400 clamp(22px,2.4vw,33px)/1.2 Georgia,serif}.sample-review h3,.sample-next strong,.review-heading strong{font:650 15px/1.4 system-ui}.review-status{margin-left:12px}.reply-insert{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0;font-weight:600}.reply-insert select{padding:9px;max-width:100%}
 @media(max-width:800px){.sample-queue button.sample-row{display:flex}.review-status{font-size:13px}}
+
+.response-library { width: min(600px, calc(100vw - 28px)); max-height: 90dvh; padding: 22px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+.response-library::backdrop { background: #192424a0; }
+.response-heading, .response-tools, .response-options { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.response-heading { justify-content: space-between; }
+.response-heading h2 { margin: 0; }
+.response-library .field { margin-block: 12px; }
+.response-library button { min-height: 42px; }
+.response-options button[aria-pressed=true] { background: var(--accent-bg); }
