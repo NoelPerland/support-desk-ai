@@ -64,3 +64,8 @@
 .response-library .field { margin-block: 12px; }
 .response-library button { min-height: 42px; }
 .response-options button[aria-pressed=true] { background: var(--accent-bg); }
+
+.ticket-handoff { margin-block: 24px; padding: 18px; background: var(--paper); }
+.ticket-handoff h2 { margin: 0 0 8px; }
+.ticket-handoff p { margin: 0 0 12px; }
+.ticket-handoff .button { margin: 0 8px 8px 0; }

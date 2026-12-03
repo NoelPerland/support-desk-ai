@@ -151,3 +151,20 @@ export function isOverdue(due: string, now = new Date()) {
 
 }
 
+
+export function exportHandoff(record: RecordItem): string {
+  const ticket = record.result as Ticket;
+  return [
+    ticket.title,
+    record.state + " · " + ticket.priority + " priority · " + ticket.category,
+    "",
+    "Situation",
+    ticket.summary,
+    "",
+    "Reply",
+    ticket.reply,
+    "",
+    "Internal next steps",
+    ...ticket.nextSteps.map(step => "- " + step),
+  ].join("\n");
+}
